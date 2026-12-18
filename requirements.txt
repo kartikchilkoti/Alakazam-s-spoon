@@ -1,0 +1,5 @@
+opencv-python<4.12
+mediapipe<0.10.30
+scikit-learn
+pyautogui
+numpy>=1.26.3,<2
